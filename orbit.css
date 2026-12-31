@@ -1,0 +1,53 @@
+body{background:linear-gradient(#03080d33,#02060ac4),url(galaxy.webp) center/cover fixed;color:#f5f5f1}
+main{max-width:1190px}
+.hero,.box,.hangar,.recall,.deck,.switch{border:1px solid #a4c8df38;border-radius:12px;background:#09121be8}
+.hero{background:linear-gradient(90deg,#03070cf5,transparent 64%),url(horizon.webp) 100% center/72% auto no-repeat,url(galaxy.webp) center/cover;background-blend-mode:normal,screen,normal;padding:48px 5%}
+.hero h1{font-weight:500;letter-spacing:.14em}
+button,input,.choices button{background:#172530;border-radius:7px}
+.cta,.switch .active{background:#f2d6ac;color:#231b12;box-shadow:none}
+.tag,.gold,.lv,.hero .tag{color:#f1d3ad}
+.sub,small,.info,.hero p,.hero small,header button,nav button,.hangar summary{color:#bdccd6}
+.meter{height:4px}
+.meter i{background:linear-gradient(90deg,#af8056,#ffe1b8)}
+#monster{gap:14px;margin-bottom:12px}
+.flight{flex:1;min-width:155px;color:#edd6b9}
+.horizon,.mark{display:block;width:150px;aspect-ratio:1.9;background:url(horizon.webp) center/cover;mix-blend-mode:screen}
+.mark{width:55px}
+@media(prefers-reduced-motion:no-preference){
+.horizon,.mark{animation:orbit 6s ease-in-out infinite alternate}
+@keyframes orbit{from{filter:brightness(.86);transform:rotate(-4deg)}to{filter:brightness(1.32);transform:rotate(5deg)}}
+}
+.game .box{background:#071019f7}
+.game h2{font-size:clamp(19px,2vw,24px);line-height:1.65;font-weight:500;text-align:left}
+.chart rect{fill:#658faa}
+.choices span{color:#dae5ef}
+.deck{background:linear-gradient(155deg,#1a2a37aa,#05090ede)}
+.ball,.deck:nth-child(even) .ball{outline:none;transform:rotate(-18deg);background:radial-gradient(circle at 92% 65%,#020408 29%,transparent 76%),url(galaxy.webp) center/cover,var(--a);background-blend-mode:normal,luminosity,normal;box-shadow:inset 3px 1px 5px var(--a),-4px -1px 18px var(--h)}
+.ball:before,.ball:after{display:none}
+.deck:last-child .ball{outline:none}
+.companion{width:48px;aspect-ratio:1;border-radius:50%;background:radial-gradient(#fffcdf,#e89647 23%,#a4552244 50%,transparent 70%);filter:drop-shadow(0 0 7px #ffab66)}
+.phase1{transform:scale(1.28)}
+.phase2{transform:scale(1.55);filter:hue-rotate(180deg)}
+.recall{margin:16px 0;padding:16px;border-color:#d1a87288}
+#repair{margin-top:16px}
+#repair button:disabled{opacity:.4}
+@media(max-width:640px){
+.hero{background-size:auto,105% auto,cover;background-position:center,-140% center,center;padding:24px 16px}
+.hero h1,.hero p{text-shadow:0 1px 7px black}
+.horizon{width:92px}
+.recall{flex-wrap:wrap}
+header button:first-child{font-size:18px}
+.mark{width:32px}
+}
+.hero{background-image:linear-gradient(90deg,#03070cf5,transparent 64%),url(horizon.webp),radial-gradient(circle at 64% 50%,black 16%,transparent 26%),url(galaxy.webp);background-size:auto,72% auto,100% 100%,cover;background-position:center,right center,center,center;background-blend-mode:normal,screen,normal,normal}
+.horizon,.mark{mix-blend-mode:normal;mask-image:radial-gradient(ellipse,#000 42%,transparent 74%)}
+nav button:first-child{font-size:15px;padding:8px 12px;color:#bdccd6}
+nav button.active{background:#273741;color:white}
+@media(max-width:640px){
+.hero{background-size:auto,89% auto,100% 100%,cover;background-position:center,280% center,center,center;background-image:linear-gradient(90deg,#03070cf5 10%,#03070c99 45%,transparent 75%),url(horizon.webp),radial-gradient(circle at 75% 50%,black 18%,transparent 30%),url(galaxy.webp)}
+}
+.tutor{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;border-top:1px solid #a4c8df38;padding-top:16px}
+.tutor a,.tutor button{font:600 15px/1.5 system-ui;padding:11px 14px;border-radius:7px}
+.tutor a{background:#b4e2dc;color:#0a2526;text-decoration:none}
+.tutor small,.tutor textarea{width:100%}
+.tutor textarea{background:#101e29;color:white;min-height:180px;padding:12px;font:inherit}
